@@ -10,15 +10,6 @@ class TodoDetailViewModel(
 
     private val _state = MutableStateFlow(TodoDetailState(todo))
     val state = _state.asStateFlow()
-
-    init {
-        println("TodoDetailViewModel initialized for $todo")
-    }
-
-    override fun onCleared() {
-        super.onCleared()
-        println("TodoDetailViewModel cleared for $todo")
-    }
 }
 
 data class TodoDetailState(
